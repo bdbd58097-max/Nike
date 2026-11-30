@@ -6,6 +6,7 @@
   min-width: 375px;
   min-height: 200vh;
   background-color: var(--bg-color);
+  color: var(--main-color);
 }
 .container {
   max-width: min(var(--container-width), 100% - var(--container-padding) * 2);

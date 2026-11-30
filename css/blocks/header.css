@@ -2,6 +2,7 @@
   position: fixed;
   top: 0;
   right: 0;
+  z-index: var(--layer-1);
   left: 0;
   padding-block: 32px;
   background-color: var(--bg-color);
@@ -20,6 +21,7 @@
     flex-grow: 1;
   }
   .header__logo {
+    /* min-width 375px max-width 998px */
     margin-right: clamp(30px, -11.585rem + 21.21vw, 120px);
   }
 }
@@ -126,7 +128,7 @@
   transition: color var(--transition-time);
 }
 @media (any-hover: hover) {
-  .header__actions-button:active {
+  .header__actions-button:hover {
     color: var(--accent-color);
   }
 }
