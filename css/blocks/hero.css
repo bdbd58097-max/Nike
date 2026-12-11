@@ -2,10 +2,9 @@
   position: relative;
 }
 .hero__container {
-  position: relative;
   display: flex;
+  position: relative;
   flex-direction: column;
-  /* min-width 375px max-width 992px */
   min-height: clamp(433px, 13.823rem + 56.49vw, 742px);
 }
 @media (width > 768px) {
@@ -13,37 +12,40 @@
     padding-top: 60px;
   }
 }
-
 @media (width <= 768px) and (width > 576px) {
   .hero__container {
     padding-top: 20px;
   }
 }
 .hero__header {
+  flex-grow: 1;
   display: flex;
   justify-content: center;
-  flex-grow: 1;
 }
 @media (width > 992px) {
   .hero__header {
     align-items: center;
   }
 }
+@media (width <= 992px) {
+  .hero__header {
+    flex-direction: column;
+  }
+}
+
 .hero__benefits-list {
   display: flex;
   flex-direction: column;
   gap: 5px;
 }
-
 @media (width > 992px) {
   .hero__benefits-list {
     position: absolute;
     left: 0;
   }
 }
-
 @media (width <= 992px) {
-  .hero__header {
+  .hero__benefits-list {
     flex-direction: column;
   }
 }
@@ -57,6 +59,11 @@
   text-transform: uppercase;
   color: var(--secondary-color);
   padding-right: 48px;
+
+  transition:
+    color var(--transition-time),
+    transform var(--transition-time);
+  cursor: pointer;
 }
 @media (width > 992px) {
   .hero__benefits-item {
@@ -68,28 +75,38 @@
     font-size: 14px;
   }
 }
+
+.hero__benefits-item:hover:nth-child(1) {
+  transform: translateY(-5px);
+}
+.hero__benefits-item:hover:nth-child(2) {
+  transform: translateY(5px);
+}
+.hero__benefits-item:hover {
+  color: var(--accent-color);
+}
 .hero__title {
   display: flex;
   justify-content: center;
-  gap: clamp(0.5rem, 0.09rem + 1.75vw, 2.188rem);
   font-family: var(--font-family);
   font-weight: 600;
+  gap: clamp(0.5rem, 0.09rem + 1.75vw, 2.188rem);
   font-size: clamp(3rem, 1.786rem + 5.18vw, 8rem);
+
   text-transform: uppercase;
   color: var(--main-color);
 }
 .hero__title-accent {
   color: transparent;
-  -webkit-text-stroke: 3px var(--accent-color);
 }
-@media (width > 992px) {
+@media (width > 768px) {
   .hero__title-accent {
     -webkit-text-stroke: 3px var(--accent-color);
   }
 }
-@media (width <= 576px) {
+@media (width <= 768px) {
   .hero__title-accent {
-    -webkit-text-stroke: 2.3px var(--accent-color);
+    -webkit-text-stroke: 2px var(--accent-color);
   }
 }
 .hero__img {
