@@ -1,0 +1,74 @@
+@media (width > 576px) {
+  .Air-mag {
+    padding-bottom: 93px;
+  }
+}
+@media (width <= 576px) {
+  .Air-mag {
+    padding-bottom: 93px;
+  }
+  .Air-mag__title {
+    margin-bottom: 13px;
+  }
+}
+
+.Air-mag__description {
+  padding-bottom: 15px;
+}
+@media (width > 576px) {
+  .Air-mag__description {
+    display: flex;
+  }
+  .Air-mag__title {
+    margin-bottom: 10px;
+  }
+}
+@media (width <= 576px) {
+  .Air-mag__description {
+    display: block;
+  }
+}
+.Air-mag__description::before {
+  content: "";
+  display: block;
+  flex-shrink: 0;
+  width: 131px;
+  height: 40px;
+  background-image: url(../../icons/rectangle-decor-icon.svg);
+  transform: translateX(-13px);
+}
+.Air-mag__info-wrapper {
+  display: flex;
+}
+
+@media (width <= 768px) {
+  .Air-mag__info-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.Air-mag__info-img {
+  width: 100%;
+}
+.Air-mag__info-list {
+  transform: translateY(71px);
+}
+@media (width > 992px) {
+  .Air-mag__info-list {
+    max-width: 293px;
+  }
+  .Air-mag__info-wrapper {
+    gap: 40px;
+  }
+}
+.Air-mag__info-item {
+  padding-bottom: 40px;
+}
+.Air-mag__info-item::before {
+  content: "";
+  width: 45px;
+  height: 33px;
+  display: block;
+  background-image: url(../../icons/double-checkbox.svg);
+  transform: translateX(-8px);
+}

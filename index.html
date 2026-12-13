@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html class="page" lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -27,7 +27,7 @@
         <nav id="header__menu" class="header__menu menu">
           <ul class="menu__list">
             <li class="menu__item">
-              <a href="#Air Mag" class="menu__link">Air Mag</a>
+              <a href="#Air_Mag" class="menu__link">Air Mag</a>
             </li>
             <li class="menu__item">
               <a href="#Sizes" class="menu__link">Размеры</a>
@@ -86,11 +86,15 @@
               Nike <span class="hero__title-accent">Air</span> Mag
             </h1>
           </header>
-          <img
-            src="./images/Nike-air-mag-1.png"
-            alt="Кросовок Nike Air Mag с кольцом во круге"
-            class="hero__img"
-          />
+          <picture>
+            <source srcset="./images/Nike-air-mag-1.webp" type="image/webp" />
+            <img
+              src="./images/Nike-air-mag-1.png"
+              alt="Кросовок Nike Air Mag с кольцом под подошовой"
+              class="hero__img"
+            />
+          </picture>
+
           <footer class="hero__footer">
             <a href="#" class="hero__details"
               >Подробнее
@@ -105,5 +109,39 @@
         </div>
       </section>
     </main>
+    <section id="Air_Mag" class="Air-mag">
+      <div class="container">
+        <h2 class="Air-mag__title title-md">Air Mag</h2>
+        <p class="Air-mag__description title-regular">
+          Это не просто кроссовки — это шаг в будущее. С уникальным дизайном и
+          передовыми технологиями, эти кроссовки вдохновлены легендарной
+          киноделией и готовы сопровождать вас в любых приключениях.
+        </p>
+        <div class="Air-mag__info-wrapper">
+          <picture>
+            <source srcset="./images/Nike-air-mag-2.webp" type="image/webp" />
+            <img
+              width="911"
+              height="635"
+              loading="lazy"
+              class="Air-mag__info-img"
+              src="./images/Nike-air-mag-2.png"
+              alt="Кросовоки Nike Air Mag с кольцом вокруг"
+            />
+          </picture>
+
+          <ul class="Air-mag__info-list">
+            <li class="Air-mag__info-item title-light">
+              инновационная технология амортизации, которая обеспечивает
+              непревзойденную поддержу суставов
+            </li>
+            <li class="Air-mag__info-item title-light">
+              высококачественные синтетические материалы для долговечности
+              и комфорта
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </body>
 </html>
