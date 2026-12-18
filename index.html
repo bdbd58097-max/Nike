@@ -4,12 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nike Air Mag</title>
+    <link rel="stylesheet" href="./css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
     <link
       rel="shortcut icon"
       href="./icons/nike-favicon-48x48.ico"
       type="image/x-icon"
     />
-    <link rel="stylesheet" href="./css/index.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+      defer
+    ></script>
     <script src="./js/index.js" type="module"></script>
   </head>
   <body class="page__body">
@@ -27,16 +35,16 @@
         <nav id="header__menu" class="header__menu menu">
           <ul class="menu__list">
             <li class="menu__item">
-              <a href="#Air_Mag" class="menu__link">Air Mag</a>
+              <a href="#air_Mag" class="menu__link">Air Mag</a>
             </li>
             <li class="menu__item">
-              <a href="#Sizes" class="menu__link">Размеры</a>
+              <a href="#sizes" class="menu__link">Размеры</a>
             </li>
             <li class="menu__item">
-              <a href="#Charactiristics" class="menu__link">Характеристики</a>
+              <a href="#charactiristics" class="menu__link">Характеристики</a>
             </li>
             <li class="menu__item">
-              <a href="#Top model" class="menu__link">Другие ТОП модели</a>
+              <a href="#top model" class="menu__link">Другие ТОП модели</a>
             </li>
           </ul>
         </nav>
@@ -109,7 +117,7 @@
         </div>
       </section>
     </main>
-    <section id="Air_Mag" class="Air-mag">
+    <section id="air_Mag" class="Air-mag">
       <div class="container">
         <h2 class="Air-mag__title title-md">Air Mag</h2>
         <p class="Air-mag__description title-regular">
@@ -140,6 +148,66 @@
               и комфорта
             </li>
           </ul>
+        </div>
+      </div>
+    </section>
+    <section id="sizes" class="sizes section">
+      <div class="container">
+        <h2 class="sizes__title title-md section-title">Размеры</h2>
+        <div class="sizes__slider-wrapper">
+          <button>
+            <svg class="sizes__slider-button sizes__slider-button--prev">
+              <use
+                class="sizes__slider-icon"
+                href="./icons/main-sprite.svg#double-arrow"
+              ></use>
+            </svg>
+          </button>
+          <button>
+            <svg class="sizes__slider-button sizes__slider-button--next">
+              <use
+                class="sizes__slider-icon"
+                href="./icons/main-sprite.svg#double-arrow"
+              ></use>
+            </svg>
+          </button>
+          <div class="swiper sizes__slider">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="sizes__slide-inner">
+                  <picture>
+                    <source srcset="./sizes-slides/nike-air-mag-slide-1.webp" />
+                    <img
+                      src="./sizes-slides/nike-air-mag-slide-1.png"
+                      alt="Кросовки nike air mag, вид спереди"
+                    />
+                  </picture>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="sizes__slide-inner">
+                  <picture>
+                    <source srcset="./sizes-slides/nike-air-mag-slide-2.webp" />
+                    <img
+                      src="./sizes-slides/nike-air-mag-slide-2.png"
+                      alt="Кросовки nike air mag, вид спереди"
+                    />
+                  </picture>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="sizes__slide-inner">
+                  <picture>
+                    <source srcset="./sizes-slides/nike-air-mag-slide-3.webp" />
+                    <img
+                      src="./sizes-slides/nike-air-mag-slide-3.png"
+                      alt="Кросовки nike air mag, вид спереди"
+                    />
+                  </picture>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

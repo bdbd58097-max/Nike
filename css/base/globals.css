@@ -38,3 +38,19 @@ img {
 .title-regular {
   font-weight: 400;
 }
+@media (width > 576px) {
+  .section {
+    padding-bottom: 140px;
+  }
+  .section-title {
+    padding-bottom: 40px;
+  }
+}
+@media (width <= 576px) {
+  .section {
+    padding-bottom: 80px;
+  }
+  .section-title {
+    padding-bottom: 30px;
+  }
+}
