@@ -115,10 +115,12 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
+.product__sizes-title {
+  margin-bottom: 20px;
+}
 @media (width > 576px) {
   .product__sizes-title {
     font-size: 16px;
-    margin-bottom: 20px;
   }
 }
 @media (width <= 576px) {
@@ -251,5 +253,10 @@
   .product__sizes-order-link:hover {
     border-color: var(--accent-color);
     color: var(--accent-color);
+  }
+}
+@media (width <= 576px) {
+  .product__sizes-wrapper {
+    flex-direction: column;
   }
 }
