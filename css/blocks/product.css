@@ -209,7 +209,11 @@
   color: var(--bg-color);
   transition: box-shadow var(--transition-time);
 }
-
+@media (width <= 420px) {
+  .product__buy-button {
+    width: 100%;
+  }
+}
 @media (any-hover: hover) {
   .product__buy-button:hover {
     box-shadow: var(--shadow-accent-glow);
@@ -225,6 +229,11 @@
   transition:
     border-color var(--transition-time),
     box-shadow var(--transition-time);
+}
+@media (width <= 420px) {
+  .product__cart-button {
+    flex-shrink: 0;
+  }
 }
 @media (any-hover: hover) {
   .product__cart-button:hover {

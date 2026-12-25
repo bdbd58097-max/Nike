@@ -9,6 +9,7 @@
 }
 .header--fixed {
   box-shadow: 0 0 20px 0 #181817;
+  overflow-y: hidden;
 }
 .header__container {
   display: flex;
